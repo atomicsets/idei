@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Idei — Support</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container {
+      max-width: 640px;
+      background: white;
+      border-radius: 18px;
+      padding: 44px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.25);
+    }
+    h1 { color: #6366f1; margin-bottom: 6px; font-size: 2.4em; }
+    .subtitle { color: #6b7280; margin-bottom: 32px; font-size: 1.05em; }
+    h2 { color: #1f2937; margin-top: 32px; margin-bottom: 14px; font-size: 1.35em; }
+    p { margin-bottom: 14px; color: #374151; }
+    a { color: #6366f1; }
+    .contact-button {
+      display: inline-block;
+      background: #6366f1;
+      color: white;
+      padding: 14px 28px;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-top: 16px;
+      transition: background 0.2s ease;
+    }
+    .contact-button:hover { background: #4f46e5; }
+    .faq {
+      background: #f9fafb;
+      padding: 18px 20px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      border-left: 3px solid #6366f1;
+    }
+    .faq h3 { color: #1f2937; margin-bottom: 8px; font-size: 1.05em; }
+    .faq p { margin-bottom: 0; color: #4b5563; font-size: 0.96em; }
+    .footer {
+      margin-top: 40px;
+      padding-top: 22px;
+      border-top: 1px solid #e5e7eb;
+      text-align: center;
+      color: #9ca3af;
+      font-size: 0.88em;
+    }
+    .links { margin-top: 16px; }
+    .links a { margin-right: 16px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Idei</h1>
+    <p class="subtitle">Voice-first capture into local markdown</p>
+
+    <p>Welcome. Idei turns short voice or text utterances into organized markdown files on your phone, with a small intelligent layer for routing, search, and reminders. Everything stays on your device.</p>
+
+    <h2>Need help?</h2>
+    <p>For support, questions, or feedback, email us:</p>
+    <a href="mailto:dev@atomicsets.app" class="contact-button">📧 Contact Support</a>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq">
+      <h3>Where does my data go?</h3>
+      <p>Everything stays on your device. There is no Idei server. When you use AI features, your input is sent directly from your phone to Anthropic (and optionally OpenAI for voice) using API keys you provide. We have no copy of any of it.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Why do I need an API key?</h3>
+      <p>Idei doesn't run its own AI backend. To keep costs predictable, privacy strong, and the app maintainable as a one-person project, you bring your own keys for Anthropic (required) and optionally OpenAI (for in-app voice). You get an Anthropic key at <a href="https://console.anthropic.com">console.anthropic.com</a> and an OpenAI key at <a href="https://platform.openai.com">platform.openai.com</a>.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How much does it cost to run?</h3>
+      <p>You pay Anthropic and OpenAI directly for usage. With prompt caching enabled (default), expect roughly $0.001–$0.005 per capture or question for typical use. The Settings → Usage screen shows your token totals and an estimated cost. Set a spending limit on your Anthropic key for peace of mind.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Can I try Idei without a key?</h3>
+      <p>Yes. On first launch, the home screen offers a "Load demo vault" option — it seeds the app with realistic example files so you can explore the Vault, Dashboard widgets, Graph view, and Calendar without any API calls. Capture and Q&A features still require a key.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Where is my data backed up?</h3>
+      <p>Idei does not back up your data to any server. To preserve your vault: enable iCloud Backup (iOS Settings → [your name] → iCloud → iCloud Backup → include Idei). The vault directory is also accessible via the iOS Files app — you can copy it to any folder for manual backup.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Will reminders fire when the app is closed?</h3>
+      <p>Yes. Reminders are scheduled as local OS notifications. They fire whether the app is open, in the background, or closed, as long as you've granted notification permission and the device is awake (or wakes up in time). They do not require an internet connection at firing time.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Does Idei sync across devices?</h3>
+      <p>Not at the moment. If you have iCloud Backup enabled, your vault rides along with normal device backups, but live two-device sync is not supported.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How do I delete everything?</h3>
+      <p>Settings → "Clear all data" wipes the entire vault, indexes, and resets the app to first-launch state. Your API keys are removed separately via the key fields in Settings. Deleting the app from the home screen removes everything in one step.</p>
+    </div>
+
+    <h2>Privacy & Terms</h2>
+    <div class="links">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+    </div>
+
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:dev@atomicsets.app">dev@atomicsets.app</a><br>
+    <strong>Response Time:</strong> We aim to respond within 14 business days.</p>
+
+    <div class="footer">
+      &copy; 2026 Idei. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
