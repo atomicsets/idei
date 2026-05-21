@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Idei</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+      color: #1f2937;
+    }
+    h1 { color: #111827; border-bottom: 2px solid #6366f1; padding-bottom: 10px; margin-bottom: 4px; }
+    h2 { color: #1f2937; margin-top: 36px; }
+    h3 { color: #374151; margin-top: 22px; }
+    p, li { color: #374151; }
+    a { color: #6366f1; }
+    strong { color: #111827; }
+    ul { padding-left: 22px; }
+    code { background: #f3f4f6; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+    .updated { color: #6b7280; margin-top: 0; }
+    .note { background: #f3f4f6; padding: 14px 18px; border-left: 4px solid #6366f1; margin: 20px 0; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="updated"><strong>Last Updated:</strong> May 2026</p>
+
+  <h2>Introduction</h2>
+  <p>This Privacy Policy describes how Idei ("the App," "we," "us," or "our") handles your information. Idei is a personal voice and text capture app that organizes your thoughts into markdown files on your device.</p>
+  <p>We are committed to a privacy-first design: the App has <strong>no backend servers</strong>, <strong>no user accounts</strong>, and <strong>collects no data about you</strong>. The vast majority of this policy describes what we <em>don't</em> do.</p>
+
+  <h2>Data We Collect</h2>
+  <p><strong>None.</strong></p>
+  <p>Idei does not operate any servers that collect, store, or process your data. We do not require an account, an email address, or any sign-up. We have no database of users. We have no way to identify you.</p>
+
+  <h2>Data Stored on Your Device</h2>
+  <p>Everything Idei creates stays on your device, in the App's sandboxed storage:</p>
+  <ul>
+    <li><strong>Your vault:</strong> markdown files organized in folders (journal, reminders, topics, papers, etc.). These are the captures you create through the App.</li>
+    <li><strong>Indexes:</strong> auxiliary JSON files (<code>_index.json</code>, <code>_entities.json</code>, <code>_suggestions.json</code>, <code>_notifications.json</code>) the App maintains to make search and widgets fast. Derived from your vault files.</li>
+    <li><strong>API keys</strong> (see "Third-Party Services" below): stored in the platform's secure store (iOS Keychain on iPhone / Android Keystore on Android). Encrypted at rest by the operating system. Never transmitted to us.</li>
+    <li><strong>App preferences:</strong> your selected "soul" persona, toggle states (auto-send, voice mode, etc.), feature opt-ins (entity extraction, dreaming). Stored in the platform's secure store.</li>
+    <li><strong>Usage counters</strong> (optional, local): a per-device count of LLM tokens used, visible in Settings → Usage. Never transmitted anywhere.</li>
+  </ul>
+  <p>You can view, edit, export, or delete any of this data at any time:</p>
+  <ul>
+    <li>Through the App: edit any file in the Vault tab; use Settings → "Clear all data" to wipe everything.</li>
+    <li>Through the iOS Files app: the vault directory is exposed via iOS file sharing (you can browse your <code>.md</code> files in any text editor).</li>
+    <li>By deleting the App: removes everything on the device.</li>
+  </ul>
+  <p>We have <strong>no copy</strong> of any of it. There is nothing for us to delete on your behalf.</p>
+
+  <h2>Third-Party Services You Send Data To Through the App</h2>
+  <p>Idei is a "Bring Your Own Key" (BYOK) app. You provide API keys for the AI providers you want to use, and the App sends your inputs directly to those providers from your device. We do not proxy these requests. We do not see this data.</p>
+
+  <h3>Anthropic Claude (required)</h3>
+  <p>When you capture text, ask a question, run a digest, or run dreaming:</p>
+  <ul>
+    <li>Your latest input text</li>
+    <li>The conversation history of recent captures (auto-cleared after 5 minutes of inactivity)</li>
+    <li>A summary index of your vault (file paths, titles, types, tags, last-modified dates, brief excerpts, and — if you've enabled entity extraction — extracted entity names)</li>
+    <li>The current date and timezone</li>
+  </ul>
+  <p>…is sent to <code>https://api.anthropic.com</code> using <strong>your</strong> Anthropic API key. Anthropic's handling of this data is governed by <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a> and <a href="https://www.anthropic.com/legal/aup">Anthropic's API Terms</a>.</p>
+
+  <h3>OpenAI Whisper and TTS (optional)</h3>
+  <p>When you record voice using the in-app mic, the audio file is sent to <code>https://api.openai.com/v1/audio/transcriptions</code> (Whisper). When the App speaks an answer aloud, the answer text is sent to OpenAI's text-to-speech endpoint. Both calls use <strong>your</strong> OpenAI API key. OpenAI's handling of this data is governed by <a href="https://openai.com/policies/privacy-policy">OpenAI's Privacy Policy</a> and <a href="https://openai.com/policies/business-terms">OpenAI's API Terms</a>.</p>
+  <p>If you do not provide an OpenAI API key, in-app voice features are disabled. The keyboard mic (iOS's built-in dictation) is unaffected and is governed by Apple's privacy policy.</p>
+
+  <h3>Apple App Store / Google Play</h3>
+  <p>The App is distributed through the Apple App Store. If you have enabled "Share With App Developers" in iOS Settings → Privacy &amp; Security → Analytics &amp; Improvements, Apple may share <strong>aggregated, anonymous</strong> usage statistics with us (e.g., daily-active-installations count, crash reports, country distribution). This data is not linked to your identity and we cannot see what individual users do. If you prefer, you can disable this in your iOS settings.</p>
+  <p>We do not receive or have access to App Store data beyond what Apple makes available in the developer dashboard.</p>
+
+  <h2>What We Do NOT Do</h2>
+  <p>We do not:</p>
+  <ul>
+    <li>Operate any backend server</li>
+    <li>Run analytics, telemetry, or behavioral tracking</li>
+    <li>Use third-party SDKs that collect data (no Firebase, Crashlytics, Sentry, AppsFlyer, etc.)</li>
+    <li>Show advertisements</li>
+    <li>Sell, rent, share, or trade any data</li>
+    <li>Track you across apps or websites</li>
+    <li>Receive a copy of anything you capture</li>
+    <li>Receive a copy of voice recordings</li>
+    <li>Receive a copy of your Anthropic or OpenAI API keys</li>
+    <li>Send marketing or promotional communications</li>
+    <li>Use cookies (the App is not a website)</li>
+  </ul>
+
+  <h2>Permissions the App Requests</h2>
+  <p>iOS / Android may prompt you to grant the App these permissions. Each is optional and can be revoked through your device settings:</p>
+  <ul>
+    <li><strong>Microphone</strong> — required for in-app voice capture. Audio is sent to OpenAI Whisper for transcription (see above). Without this permission, you can still capture using the keyboard.</li>
+    <li><strong>Notifications</strong> — required for time-bound reminders. When you create a reminder with a future fire time, the App schedules a local OS notification. No push notifications are used; nothing comes from our servers (we have none).</li>
+    <li><strong>File sharing</strong> (iOS only, via the Files app) — exposes your vault directory in the Files app so you can browse your markdown files externally. This is for your convenience; data does not leave your device.</li>
+  </ul>
+
+  <h2>API Keys</h2>
+  <p>When you enter an Anthropic or OpenAI API key in Settings, it is stored in your device's secure storage (iOS Keychain or Android Keystore). The key is:</p>
+  <ul>
+    <li>Encrypted at rest by the operating system</li>
+    <li>Never transmitted to us</li>
+    <li>Used only to authenticate your requests to Anthropic / OpenAI</li>
+    <li>Deletable at any time through Settings</li>
+  </ul>
+  <p>If your device is compromised, an attacker with full device access could read the keys. This is the same risk profile as any password manager. You should:</p>
+  <ul>
+    <li>Use a device passcode / biometric lock</li>
+    <li>Rotate the keys via the provider's dashboard if you suspect compromise</li>
+    <li>Set spending limits on the keys at <a href="https://console.anthropic.com">console.anthropic.com</a> / <a href="https://platform.openai.com">platform.openai.com</a></li>
+  </ul>
+
+  <h2>Children's Privacy</h2>
+  <p>Idei is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. Since the App collects no information, there is no children's information for us to inadvertently store. If you are a parent or guardian and believe your child is using the App, you may simply delete it from their device.</p>
+
+  <h2>Regional Privacy Rights</h2>
+  <p>The privacy laws of various jurisdictions (GDPR for EU/EEA, CCPA for California, etc.) grant residents specific rights including access, deletion, correction, and portability of personal data.</p>
+  <p>Since Idei collects no personal data and operates no servers:</p>
+  <ul>
+    <li>We have nothing to disclose in response to an access request</li>
+    <li>We have nothing to delete in response to a deletion request</li>
+    <li>We have nothing to export in response to a portability request</li>
+    <li>We do not "sell" personal information (and therefore have no opt-out)</li>
+    <li>We do not "process" personal information (within the meaning of GDPR Art. 4)</li>
+  </ul>
+  <p>Your access, correction, deletion, and portability rights with respect to data <strong>stored on your device</strong> are exercised directly by you — through the App's Vault tab, the iOS Files app, or by deleting the App.</p>
+  <p>For data <strong>sent to third-party providers</strong> (Anthropic, OpenAI), your rights are governed by those providers' privacy policies, linked above. Both providers have established processes for data subject requests.</p>
+
+  <h2>Data Retention</h2>
+  <ul>
+    <li><strong>On our servers:</strong> Not applicable. We operate no servers.</li>
+    <li><strong>On your device:</strong> Indefinitely, until you delete files individually or delete the App. We have no mechanism to delete data on your device for you.</li>
+    <li><strong>At Anthropic / OpenAI:</strong> Governed by those providers' policies. As of the date above, both providers state that API inputs are not used to train their models by default and are retained for a limited period (typically 30 days) for abuse monitoring. Check the linked policies for current terms.</li>
+  </ul>
+
+  <h2>International Data Transfers</h2>
+  <p>Since we hold no data, we transfer none.</p>
+  <p>When you use the App, your data is sent directly from your device to Anthropic's and (optionally) OpenAI's API endpoints. Both providers are US-based, and their endpoints may route through datacenters in various jurisdictions. Their data transfer practices are governed by their privacy policies.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>If we change this policy, we will update the "Last Updated" date at the top. Since we have no email list and no user accounts, we cannot notify you directly. We recommend reviewing this page when the App updates.</p>
+  <p>If a future version of Idei introduces practices that meaningfully change what data leaves your device (e.g., an optional cloud sync feature), we will announce it in the App's release notes and in this policy in advance of release.</p>
+
+  <h2>Contact</h2>
+  <p>For questions about this Privacy Policy:</p>
+  <p><strong>Email:</strong> <a href="mailto:dev@atomicsets.app">dev@atomicsets.app</a></p>
+  <p>We aim to respond within 30 days.</p>
+
+  <h2>Your Consent</h2>
+  <p>By using Idei, you acknowledge that you have read and understood this Privacy Policy and consent to the data flow described above (sending data directly to Anthropic and, optionally, OpenAI using API keys you provide).</p>
+  <p>If you do not consent, please do not use the App, or refrain from entering API keys (in which case the App will function only in demo mode with example data and no LLM calls).</p>
+</body>
+</html>
