@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — Idei</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+      color: #1f2937;
+    }
+    h1 { color: #111827; border-bottom: 2px solid #6366f1; padding-bottom: 10px; margin-bottom: 4px; }
+    h2 { color: #1f2937; margin-top: 36px; }
+    h3 { color: #374151; margin-top: 22px; }
+    p, li { color: #374151; }
+    a { color: #6366f1; }
+    strong { color: #111827; }
+    ul { padding-left: 22px; }
+    code { background: #f3f4f6; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+    .updated { color: #6b7280; margin-top: 0; }
+    .caps { font-size: 0.95em; }
+  </style>
+</head>
+<body>
+  <h1>Terms of Service</h1>
+  <p class="updated"><strong>Last Updated:</strong> May 2026</p>
+
+  <h2>Agreement</h2>
+  <p>By installing or using the Idei mobile application (the "App"), you agree to these Terms of Service ("Terms"). If you do not agree, do not use the App.</p>
+
+  <h2>Definitions</h2>
+  <ul>
+    <li><strong>"We," "Us," "Our"</strong> — the developer of Idei.</li>
+    <li><strong>"You," "Your"</strong> — the person using the App.</li>
+    <li><strong>"Service"</strong> — the Idei App and any related materials.</li>
+    <li><strong>"Your Content"</strong> — markdown files, notes, voice recordings, and other content you create through the App.</li>
+    <li><strong>"AI Providers"</strong> — third-party services Idei sends your input to, currently Anthropic (for Claude) and optionally OpenAI (for Whisper and text-to-speech).</li>
+  </ul>
+
+  <h2>Eligibility</h2>
+  <p>By using the App, you represent that you are at least 13 years old (or the age of digital consent in your jurisdiction), and that you have the legal capacity to enter into this agreement.</p>
+
+  <h2>License</h2>
+  <p>We grant you a personal, limited, non-exclusive, non-transferable, revocable license to use the App on devices you own or control, for personal and non-commercial use.</p>
+  <p>You may not:</p>
+  <ul>
+    <li>Reverse engineer, decompile, or disassemble the App</li>
+    <li>Remove or alter copyright or trademark notices</li>
+    <li>Use the App for illegal purposes</li>
+    <li>Distribute or sublicense the App</li>
+    <li>Use the App in any way that breaches Anthropic's or OpenAI's terms of service</li>
+    <li>Use the App as a generic AI gateway by manipulating its prompts to produce content unrelated to personal capture and note-taking</li>
+  </ul>
+
+  <h2>Bring-Your-Own-Key (BYOK) Model</h2>
+  <p>Idei is a BYOK application. To use the AI features, you must provide your own API keys obtained directly from Anthropic and optionally OpenAI.</p>
+  <ul>
+    <li>You are responsible for the costs incurred against your API keys</li>
+    <li>We do not bill you and never see your billing information</li>
+    <li>You agree to comply with Anthropic's and OpenAI's terms of service when using your keys through our App</li>
+    <li>We are not responsible for any over-billing, account suspension, or other action taken against your API accounts by those providers</li>
+    <li>API key spending limits are your responsibility. We strongly recommend setting them.</li>
+  </ul>
+
+  <h2>AI Output Disclaimer</h2>
+  <p>The App uses large language models (LLMs) to route captures, answer questions, extract entities, write digests, and surface suggestions. AI models can and do:</p>
+  <ul>
+    <li>Make mistakes, including factual errors and misclassifications</li>
+    <li>Misroute captures to the wrong file or invent file structure</li>
+    <li>Hallucinate names, dates, entities, or relationships that do not exist</li>
+    <li>Misinterpret time references ("tomorrow," "in two hours"), leading to incorrect reminder scheduling</li>
+    <li>Produce dismissive, overly cheerful, or otherwise inappropriate phrasing</li>
+    <li>Output content that reflects biases present in their training data</li>
+  </ul>
+  <p><strong>You must not rely on the App for any decision that has material consequences.</strong> Specifically:</p>
+  <ul>
+    <li><strong>Do not rely on Idei reminders as the sole record</strong> of time-critical events (medical appointments, flight schedules, legal deadlines, etc.). Use your phone's primary calendar / reminder system as the source of truth and treat Idei as a convenience layer.</li>
+    <li><strong>Do not rely on Idei's organization or content for medical, legal, financial, or safety-critical decisions.</strong> Consult appropriate professionals.</li>
+    <li><strong>Verify any specific name, number, date, or claim</strong> the AI produces before acting on it.</li>
+  </ul>
+  <p>The AI's behavior depends on a model maintained by Anthropic, and may change without notice if Anthropic updates the model.</p>
+
+  <h2>Your Content</h2>
+  <p>You retain all rights to Your Content. The App stores Your Content locally on your device. We do not have a copy.</p>
+  <p>When you invoke an AI feature, the relevant portion of Your Content is transmitted from your device to the AI Providers using your API keys. See the <a href="privacy-policy.html">Privacy Policy</a> for details. The AI Providers process this data under their own terms.</p>
+  <p>You agree that Your Content will not:</p>
+  <ul>
+    <li>Infringe the intellectual property rights of others</li>
+    <li>Contain unlawful, defamatory, or abusive material</li>
+    <li>Violate any applicable law</li>
+    <li>Be used to harass or harm others</li>
+  </ul>
+
+  <h2>Notifications</h2>
+  <p>The App schedules local OS notifications based on <code>notify_at</code> fields you set in reminder files. We do not control the OS notification system. Notifications may fail to fire if:</p>
+  <ul>
+    <li>The device is off, in airplane mode, or in Do Not Disturb</li>
+    <li>The operating system has revoked the App's notification permission</li>
+    <li>The OS clock has been changed</li>
+    <li>The device is restarted while a notification is scheduled (on some Android versions)</li>
+  </ul>
+  <p>You should not rely on Idei notifications as the sole reminder for critical events. See the AI Output Disclaimer above for related cautions.</p>
+
+  <h2>Third-Party Services</h2>
+  <p>The App requires you to use third-party AI services (Anthropic, OpenAI). Your use of these services is governed by their respective terms:</p>
+  <ul>
+    <li><a href="https://www.anthropic.com/legal/aup">Anthropic Acceptable Use Policy</a></li>
+    <li><a href="https://openai.com/policies/terms-of-use">OpenAI Terms of Use</a></li>
+  </ul>
+  <p>We are not responsible for the availability, accuracy, performance, or content of these services. If a provider changes its API, prices, or terms, the App's behavior may change accordingly.</p>
+
+  <h2>No Warranties</h2>
+  <p class="caps">THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, RELIABILITY, OR NON-INFRINGEMENT.</p>
+  <p>We do not warrant that:</p>
+  <ul>
+    <li>The App will function uninterrupted or error-free</li>
+    <li>Defects will be corrected</li>
+    <li>AI outputs will be accurate or useful</li>
+    <li>Reminders will fire reliably</li>
+    <li>Your data will be preserved against device loss or failure</li>
+    <li>The App will be compatible with future operating system versions</li>
+  </ul>
+
+  <h2>Limitation of Liability</h2>
+  <p class="caps">TO THE MAXIMUM EXTENT PERMITTED BY LAW:</p>
+  <ul>
+    <li class="caps">WE SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF DATA, LOSS OF PROFITS, OR MISSED COMMITMENTS RESULTING FROM RELIANCE ON THE APP</li>
+    <li class="caps">WE SHALL NOT BE LIABLE FOR API COSTS CHARGED TO YOUR ANTHROPIC OR OPENAI ACCOUNTS, INCLUDING THOSE RESULTING FROM ABUSE OF YOUR KEYS, MISCONFIGURATION, OR APP BUGS THAT CAUSE EXCESSIVE API CALLS</li>
+    <li class="caps">WE SHALL NOT BE LIABLE FOR DECISIONS YOU MAKE BASED ON AI OUTPUT FROM THE APP</li>
+    <li class="caps">OUR TOTAL AGGREGATE LIABILITY TO YOU SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE APP (CURRENTLY $0)</li>
+  </ul>
+  <p>Some jurisdictions do not allow these limitations. To the extent they don't, our liability is limited to the maximum extent permitted by applicable law.</p>
+
+  <h2>Indemnification</h2>
+  <p>You agree to indemnify and hold us harmless from any claims, damages, losses, or expenses (including legal fees) arising from:</p>
+  <ul>
+    <li>Your use of the App</li>
+    <li>Your Content</li>
+    <li>Your violation of these Terms</li>
+    <li>Your violation of Anthropic's or OpenAI's terms</li>
+    <li>Decisions you made in reliance on AI output from the App</li>
+    <li>Any third party's claim against us related to your activities</li>
+  </ul>
+
+  <h2>Backup Responsibility</h2>
+  <p>Your data lives on your device. We do not back it up.</p>
+  <p>You are solely responsible for backing up Your Content. We strongly recommend:</p>
+  <ul>
+    <li>Enabling iCloud Backup on iOS (the App's vault is included in standard iOS backups)</li>
+    <li>Periodically copying the vault folder (accessible via the iOS Files app) to a separate location</li>
+    <li>Using the export feature when available</li>
+  </ul>
+  <p>We are not liable for loss of Your Content due to device failure, loss, theft, factory reset, App uninstallation, software bugs, or any other cause.</p>
+
+  <h2>Termination</h2>
+  <p>You may stop using the App at any time. To remove all of your data, delete the App from your device.</p>
+  <p>We do not maintain user accounts, so there is no account for us to terminate. We may, in our discretion, discontinue support for the App or change its functionality. Material changes will be announced via App Store release notes or in this document.</p>
+
+  <h2>Updates to the App</h2>
+  <p>The App is distributed via the Apple App Store. Updates may include new features, bug fixes, or breaking changes. Continuing to use the App after an update constitutes acceptance of any changes.</p>
+  <p>We may need to update the App to maintain compatibility with new operating system versions or with Anthropic / OpenAI API changes. We provide no guarantee that the current functionality will remain unchanged.</p>
+
+  <h2>Changes to These Terms</h2>
+  <p>We may update these Terms from time to time. Material changes will be reflected in the "Last Updated" date. Continued use after changes constitutes acceptance. If you do not agree to a new version of the Terms, your option is to stop using the App.</p>
+
+  <h2>Governing Law and Dispute Resolution</h2>
+  <p>These Terms are governed by the laws of the European Union and the developer's EU member state of establishment, without regard to conflict-of-law principles.</p>
+  <p>Nothing in these Terms limits your rights as a consumer under:</p>
+  <ul>
+    <li>The mandatory consumer protection laws of your country of residence</li>
+    <li>The EU Consumer Rights Directive (including the 14-day right of withdrawal where applicable)</li>
+    <li>The General Data Protection Regulation (GDPR)</li>
+    <li>Any other consumer protection legislation that grants you statutory rights</li>
+  </ul>
+  <p>You agree to first attempt to resolve any dispute informally by contacting us at the email below for at least 30 days before pursuing formal legal action.</p>
+  <p>If informal resolution fails, disputes may be brought in the courts competent under applicable jurisdictional rules. EU consumers retain the right to bring proceedings in the courts of their country of residence under the Brussels I Regulation (Regulation (EU) 1215/2012). EU consumers may also use the EU Online Dispute Resolution platform: <a href="https://ec.europa.eu/consumers/odr/">https://ec.europa.eu/consumers/odr/</a></p>
+
+  <h2>Severability</h2>
+  <p>If any provision of these Terms is found to be unenforceable, the remaining provisions remain in effect.</p>
+
+  <h2>Entire Agreement</h2>
+  <p>These Terms and our <a href="privacy-policy.html">Privacy Policy</a> constitute the entire agreement between you and us regarding the App. They supersede any prior agreements.</p>
+
+  <h2>Survival</h2>
+  <p>Disclaimers, limitations of liability, indemnification obligations, and other provisions that by their nature should survive termination shall survive.</p>
+
+  <h2>Contact</h2>
+  <p>For questions or notices regarding these Terms:</p>
+  <p><strong>Email:</strong> <a href="mailto:dev@atomicsets.app">dev@atomicsets.app</a></p>
+  <p>We aim to respond within 14 business days.</p>
+
+  <h2>Acknowledgment</h2>
+  <p class="caps">BY USING IDEI, YOU ACKNOWLEDGE THAT YOU HAVE READ AND UNDERSTOOD THESE TERMS OF SERVICE AND AGREE TO BE BOUND BY THEM.</p>
+</body>
+</html>
